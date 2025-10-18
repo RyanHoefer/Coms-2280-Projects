@@ -1,0 +1,5 @@
+Algorithm, Size, Time(ns)
+SelectionSort  , 500  , 3096100   
+InsertionSort  , 500  , 7901900   
+MergeSort      , 500  , 1294100   
+QuickSort      , 500  , 672900    
